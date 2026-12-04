@@ -34,8 +34,8 @@ AVAILABLE_TAGS = [
     "Sent Strategy Link (2 Options)",
     "Intro Summit/Parliament",
     "Sent CC Proposal",
-    "Sent CC Intro Link"
-    "Sent 2 Hour Feedback Link"
+    "Sent CC Intro Link",
+    "Sent 2 Hour Feedback Link",
     "PersonaWise Review",
     "Paid Consult",
     "Pro Bono Session",
@@ -733,8 +733,8 @@ PIPELINE_TAGS = [
     "PersonaWise Review",
     "Paid Consult",
     "Sent CC Proposal",
-    "Sent CC Intro Link"
-    "Sent 2 Hour Feedback Link"
+    "Sent CC Intro Link",
+    "Sent 2 Hour Feedback Link",
     "Pro Bono Session",
 ]
 
